@@ -4,5 +4,5 @@ Koppe-22 is a system with one ocean world, this mod was made to train my planetm
 ![Uploading screenshot896.png…]()
 Koppe-22b
 
-![Uploading screenshot886.png…]()
+![Uploading screenshot885.png…]()
 Submarine exploring the marine life
