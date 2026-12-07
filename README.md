@@ -1,5 +1,3 @@
-/># Koppe-22System
-
 Koppe-22 is a system with one ocean world, this mod was made to train my planetmodding skills and for fun!
 
 <img width="3840" height="2160" alt="screenshot896" src="https://github.com/user-attachments/assets/ac6b8a75-e9b4-4bda-92d4-c618451857c1" />
